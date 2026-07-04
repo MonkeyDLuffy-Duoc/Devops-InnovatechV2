@@ -285,6 +285,7 @@ resource "aws_lb_listener" "http" {
   }
 }
 
+/*
 resource "aws_lb_listener_rule" "api_ventas" {
   listener_arn = aws_lb_listener.http.arn
   priority     = 10
@@ -312,6 +313,7 @@ resource "aws_lb_listener_rule" "api_despachos" {
     }
   }
 }
+*/
 
 ############################
 # 6. EKS CLUSTER E IAM (Usando LabRole para AWS Academy)
